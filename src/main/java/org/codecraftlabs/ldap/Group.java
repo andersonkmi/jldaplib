@@ -23,8 +23,7 @@ public class Group extends BaseLDAPElement implements Comparable<Group> {
 	}
 	
 	public Group(final String name, final String dn, final String gid) {
-		super(dn, name);
-		this.memberUids = new ArrayList<>();
+		this(name, dn);
 		this.groupId = gid;
 	}
 
@@ -48,7 +47,6 @@ public class Group extends BaseLDAPElement implements Comparable<Group> {
 	 */
 	public final void add(final User member) {
 		GroupValidator.validate(member);
-		this.memberUids.add(member.getDn());
 		this.members.add(member);
 	}
 	

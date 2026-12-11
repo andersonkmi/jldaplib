@@ -70,7 +70,6 @@ public class AdminServiceImpl extends BaseService implements ILDAPAdminService {
 			attributes.put(sn);
 			attributes.put(cn);
 			attributes.put(UID, user.getId());
-			attributes.put(DN, user.getDn());
 			attributes.put("userPassword", "123456");
 			
 			this.getLDAPConnection().add(user.getDn(), attributes);

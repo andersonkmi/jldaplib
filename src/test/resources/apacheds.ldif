@@ -1,0 +1,25 @@
+dn: ou=system
+objectClass: top
+objectClass: organizationalUnit
+ou: system
+
+dn: ou=users,ou=system
+objectClass: top
+objectClass: organizationalUnit
+ou: users
+
+dn: ou=groups,ou=system
+objectClass: top
+objectClass: organizationalUnit
+ou: groups
+
+dn: uid=user001,ou=users,ou=system
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+uid: user001
+cn: User 001
+sn: User 001
+displayName: User 001
+userPassword: oldPassword

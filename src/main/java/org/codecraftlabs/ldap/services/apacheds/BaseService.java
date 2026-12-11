@@ -90,7 +90,7 @@ public abstract class BaseService {
 	
 	protected String getUserSearchFilter() {
 		StringBuffer buffer = new StringBuffer();
-		buffer.append(OBJECT_CLASS).append("=").append(this.getUserSearchFilter());
+		buffer.append(OBJECT_CLASS).append("=").append(this.getUserObjectClass());
 		return buffer.toString();
 	}
 	

@@ -1,0 +1,42 @@
+dn: dc=sharpsw,dc=org
+objectClass: top
+objectClass: domain
+dc: sharpsw
+
+dn: ou=users,dc=sharpsw,dc=org
+objectClass: top
+objectClass: organizationalUnit
+ou: users
+
+dn: ou=groups,dc=sharpsw,dc=org
+objectClass: top
+objectClass: organizationalUnit
+ou: groups
+
+dn: uid=user001,ou=users,dc=sharpsw,dc=org
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+uid: user001
+cn: User 001
+sn: User 001
+displayName: User 001
+
+dn: uid=user002,ou=users,dc=sharpsw,dc=org
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+uid: user002
+cn: User 002
+sn: User 002
+displayName: User 002
+
+dn: cn=developers,ou=groups,dc=sharpsw,dc=org
+objectClass: top
+objectClass: posixGroup
+cn: developers
+gidNumber: 1000
+memberUid: user001
+memberUid: user002
